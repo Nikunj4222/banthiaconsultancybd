@@ -1,5 +1,12 @@
-# BCS Client Handover Form
+# BCS Business Development — Module Hub
 
-Sales-to-Process handover minutes for Banthia Consultancy Services.
+Open the hub at the GitHub Pages link (index.html) in Chrome or Edge and pick a module:
 
-Open `index.html` (or the GitHub Pages link) in Chrome or Edge. Nothing typed into the form is uploaded: entries stay in the user's browser and in the PDF they download, which is then uploaded to Zoho as per the SOP.
+1. GTP24 - Expansion Certificate
+2. ANLITS22 - Expansion Certificate
+3. VGIP26 - Incentive Calculator
+4. VGIP26 - Expansion Certificate
+5. BCS Scheme Benefit Calculator
+6. Client Handover Form (Sales to Process handover minutes)
+
+Each module can also be opened directly by its file name. Nothing typed into a module is uploaded: entries stay in the user's browser and in the files they download.
